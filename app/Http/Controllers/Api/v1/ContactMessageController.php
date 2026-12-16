@@ -14,6 +14,12 @@ class ContactMessageController extends Controller
 {
     public function store(Request $request): JsonResponse
     {
+        // Campo trampa, oculto en el formulario: si viene completo es un bot.
+        // Se responde igual que siempre para que no lo note.
+        if ($request->filled('url')) {
+            return response()->json(['message' => 'created'], 201);
+        }
+
         $data = $request->validate([
             'name' => ['required', 'string', 'max:255'],
             'email' => ['required', 'email', 'max:255'],

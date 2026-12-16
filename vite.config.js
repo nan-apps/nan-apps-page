@@ -1,21 +1,26 @@
 import { defineConfig } from 'vite';
 import laravel from 'laravel-vite-plugin';
-import { bunny } from 'laravel-vite-plugin/fonts';
-import tailwindcss from '@tailwindcss/vite';
+import vue from '@vitejs/plugin-vue';
 
 export default defineConfig({
     plugins: [
         laravel({
-            input: ['resources/css/app.css', 'resources/js/app.js'],
+            input: ['resources/less/app.less', 'resources/js/app.js'],
             refresh: true,
-            fonts: [
-                bunny('Instrument Sans', {
-                    weights: [400, 500, 600],
-                }),
-            ],
         }),
-        tailwindcss(),
+        vue({
+            template: {
+                // Las imágenes con ruta absoluta (/img/...) se sirven desde public/
+                transformAssetUrls: { base: null, includeAbsolute: false },
+            },
+        }),
     ],
+    css: {
+        preprocessorOptions: {
+            // Bootstrap 3 usa divisiones sin paréntesis, como en Less 3
+            less: { math: 'always' },
+        },
+    },
     server: {
         watch: {
             ignored: ['**/storage/framework/views/**'],

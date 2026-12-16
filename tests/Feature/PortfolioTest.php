@@ -16,6 +16,8 @@ class PortfolioTest extends TestCase
     #[DataProvider('paginas')]
     public function test_las_paginas_cargan(string $url): void
     {
+        $this->withoutVite();
+
         $this->get($url)->assertOk()->assertSee('id="app"', false);
     }
 

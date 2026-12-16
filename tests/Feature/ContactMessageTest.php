@@ -73,6 +73,16 @@ class ContactMessageTest extends TestCase
         ];
     }
 
+    public function test_descarta_los_mensajes_de_bots(): void
+    {
+        Mail::fake();
+
+        $this->postJson(self::URL, $this->payload(['url' => 'https://spam.example']))->assertCreated();
+
+        $this->assertDatabaseEmpty('contact_messages');
+        Mail::assertNothingSent();
+    }
+
     public function test_si_falla_el_mail_el_mensaje_queda_guardado(): void
     {
         Exceptions::fake();

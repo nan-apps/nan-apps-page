@@ -6,19 +6,13 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>        
         <title>Gastón R. Nan | Programador Web Independiente | - @yield('title')</title>
         
-        <link rel="stylesheet" href="{{ mix('css/app.css') }}">
+        @vite(['resources/less/app.less', 'resources/js/app.js'])
 
     </head>
     <body>
 
             
         @yield('content')
-
-        <script>
-            window.Laravel = { csrfToken: '{{ csrf_token() }}' };
-        </script>
-        
-        <script src="{{ mix('js/app.js') }}" type="text/javascript"></script>
 
     </body>
 </html>
