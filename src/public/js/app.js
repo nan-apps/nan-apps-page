@@ -76536,7 +76536,7 @@ var title_comp = {
 };
 
 var social_comp = {
-	template: '\n\t<ul class="social list-inline">\n\t<li>\n\t<a title="Github" target="_blank" href="https://github.com/nan-apps/"><i class="fa fa-github-alt"></i></a>\n\t</li> \n\t<li>\n\t<a title="Linkedin" target="_blank" href="https://www.linkedin.com/in/nangastonr"><i class="fa fa-linkedin"></i></a>\n\t</li>\n\t<li>\n\t<a title="Blog" target="_blank" href="https://formento.nan-apps.com/"><i class="fa fa-rss"></i></a>\n\t</li>\n\t</ul> \n\t'
+	template: '\n\t<ul class="social list-inline">\n\t<li>\n\t<a title="Github" target="_blank" href="https://github.com/nan-apps/"><i class="fa fa-github-alt"></i></a>\n\t</li> \n\t<li>\n\t<a title="Linkedin" target="_blank" href="https://www.linkedin.com/in/nangastonr"><i class="fa fa-linkedin"></i></a>\n\t</li>\n\t</ul> \n\t'
 };
 
 /* harmony default export */ __webpack_exports__["default"] = ({

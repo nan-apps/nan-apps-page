@@ -56,9 +56,6 @@
 		<li>
 		<a title="Linkedin" target="_blank" href="https://www.linkedin.com/in/nangastonr"><i class="fa fa-linkedin"></i></a>
 		</li>
-		<li>
-		<a title="Blog" target="_blank" href="https://formento.nan-apps.com/"><i class="fa fa-rss"></i></a>
-		</li>
 		</ul> 
 		`
 	};
